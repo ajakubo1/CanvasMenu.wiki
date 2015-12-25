@@ -55,7 +55,7 @@ var SCALER = function (config) {
 
 ```
 
-Basically I've made it to listen on 'resize' event and scale canvas given in constructor. With library version 1.0.0 it would work, unfortunately :/...
+Basically I've made it to listen on 'resize' event and scale canvas given in constructor. With library version 1.0.0 it wouldn't work, unfortunately :/... Canvas is resized, but button listeners are getting messy.
 
 But - in version 1.1.0 I've managed to correct some scale issues which I've had and add some new configuration constructor. Right now, if you want to manage scale manually, you can do that by calling the following functions:
 - Menu.updateScale - updates x and y
@@ -67,3 +67,20 @@ But - in version 1.1.0 I've managed to correct some scale issues which I've had 
 
 There is also an alternative to scaling manually - it may be more preferable to you, if ``Menu`` itself is following screen rescaling. In that case, you need to call constructor with ``config.autorescale`` equal to ``true``.
 
+How does this autorescale works? Basically it listens for ``resize`` event and extracts information from canvas about ``transform`` css property (to be more precise: values for x-scale and y-scale separately), and properly updates scale variables.
+
+How would new ``Menu`` constructor work:
+
+```javascript
+
+var menuConfig = {
+    canvas: canvas,
+    width: width,
+    height: height,
+    animation: new MenuAnimation(),
+    autorescale: true
+};
+
+```
+
+Hope, you find it useful!
