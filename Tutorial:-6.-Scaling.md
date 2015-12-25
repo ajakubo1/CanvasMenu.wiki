@@ -1,3 +1,5 @@
+[<< Back](https://github.com/ajakubo1/CanvasMenu/wiki/Tutorial:-5.-Menu-Animations)
+
 [Code for this tutorial](https://github.com/ajakubo1/CanvasMenu/tree/master/samples/scale)
 
 [Demo for this tutorial](http://trash.thedimgames.com/CanvasMenu/samples/scale/)
