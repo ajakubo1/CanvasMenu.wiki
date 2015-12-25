@@ -1,3 +1,5 @@
+[<< Back](https://github.com/ajakubo1/CanvasMenu/wiki/Tutorial:-1.-Getting-started)
+
 [Code for this tutorial](https://github.com/ajakubo1/CanvasMenu/tree/master/samples/2)
 
 [Demo for this tutorial](http://trash.thedimgames.com/CanvasMenu/samples/2/)
@@ -104,3 +106,5 @@ animations for ``mainMenu`` are then suspended). When you're in ``optionsMenu`` 
 activate the ``mainMenu``.
 
 You can loop more menus like that!
+
+[Next >>](https://github.com/ajakubo1/CanvasMenu/wiki/Tutorial:-3.-Customize-buttons)
