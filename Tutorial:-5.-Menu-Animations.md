@@ -1,3 +1,5 @@
+[<< Back](https://github.com/ajakubo1/CanvasMenu/wiki/Tutorial:-4.-Button-Animations)
+
 [Code for this tutorial](https://github.com/ajakubo1/CanvasMenu/tree/master/samples/5)
 
 [Demo for this tutorial](http://trash.thedimgames.com/CanvasMenu/samples/5/)
@@ -63,3 +65,5 @@ var mainMenu = new Menu(menuConfig);
 ```
 
 I think that would be all. I hope I've clearly shown you all of the functionalities I've implemented so far. Enjoy!
+
+[Next >>](https://github.com/ajakubo1/CanvasMenu/wiki/Tutorial:-6.-Scaling)
