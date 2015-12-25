@@ -1,8 +1,10 @@
+[<< Back](https://github.com/ajakubo1/CanvasMenu/wiki/Tutorial:-2.-Two-menus-looped-together)
+
 [Code for this tutorial](https://github.com/ajakubo1/CanvasMenu/tree/master/samples/3)
 
 [Demo for this tutorial](http://trash.thedimgames.com/CanvasMenu/samples/3/)
 
-I will be customizing buttons for the code defined in the [previous example](https://github.com/ajakubo1/CanvasMenu/wiki/Two-menus-looped-together) (only for the ``mainMenu``).
+I will be customizing buttons for the code defined in the [previous example](https://github.com/ajakubo1/CanvasMenu/wiki/Tutorial:-2.-Two-menus-looped-together) (only for the ``mainMenu``).
 
 First of all, I don't really like the default colour sets. They are nasty as hell! To start changing them I need to 
 explain a couple of things.
@@ -115,3 +117,5 @@ var exitButton = new Button({
 
 And we're done! Buttons look much better now. Sort of. Ah, hell, you're a better artist than I am, I just write the 
 freakin' code :p. You do it!
+
+[Next >>](https://github.com/ajakubo1/CanvasMenu/wiki/Tutorial:-4.-Button-Animations)
