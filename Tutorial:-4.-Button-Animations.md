@@ -1,3 +1,5 @@
+[<< Back](https://github.com/ajakubo1/CanvasMenu/wiki/Tutorial:-3.-Customize-buttons)
+
 [Code for this tutorial](https://github.com/ajakubo1/CanvasMenu/tree/master/samples/4)
 
 [Demo for this tutorial](http://trash.thedimgames.com/CanvasMenu/samples/4/)
@@ -178,3 +180,6 @@ And one last thing. You need to change the constructor of ``Button`` to use the 
 
 Doesn't it look nice? Hmm... I don't really know to tell you the truth. It makes me feel a little bit... Edgy... 
 Well, you'll manage to make it better :).
+
+
+[Next >>](https://github.com/ajakubo1/CanvasMenu/wiki/Tutorial:-5.-Menu-Animations)
