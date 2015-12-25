@@ -12,7 +12,7 @@ var canvas = document.getElementById('canvas'),
 
 
 var myMenu = new Menu({
-    canvas: document.getElementById('canvas'),
+    canvas: canvas,
     width: width,
     height: height
 });
