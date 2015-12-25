@@ -63,3 +63,7 @@ In order to activate the menu, you have to initialise it:
 myMenu.init();
 
 ```
+
+One last thing I forgot to mention in original post - if you delete the ``Menu`` object, you need to call ``destroy()`` function.
+
+[Next >>](https://github.com/ajakubo1/CanvasMenu/wiki/Tutorial:-2.-Two-menus-looped-together)
